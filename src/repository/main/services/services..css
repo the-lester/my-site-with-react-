@@ -1,0 +1,217 @@
+@keyframes bgGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.service-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  min-height: 100vh;
+  padding: 4rem 2rem;
+  box-sizing: border-box;
+
+  /* پس‌زمینه گرادینت انیمیشنی */
+  background: linear-gradient(270deg, #f5f7fa, #e9f1f7, #f5f7fa);
+  background-size: 600% 600%;
+  animation: bgGradient 20s ease infinite;
+  border-radius: 24px;
+  margin: 2rem 1rem;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.service-section.left .service-text {
+  order: 1;
+  text-align: left;
+}
+
+.service-section.left .service-images {
+  order: 2;
+}
+
+.service-section.right .service-text {
+  order: 2;
+  text-align: right;
+}
+
+.service-section.right .service-images {
+  order: 1;
+}
+
+/* کارت متن */
+.service-text {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 2.5rem 3rem;
+  max-width: 480px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-text:hover {
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+  transform: translateY(-8px) scale(1.04);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.service-text h3 {
+  font-size: 2.3rem;
+  margin-bottom: 0.8rem;
+  color: #222222;
+  font-weight: 700;
+  position: relative;
+  z-index: 2;
+}
+
+/* زیرخط انیمیشنی */
+.underline {
+  height: 3px;
+  width: 70px;
+  background: linear-gradient(90deg, #e9dcbe 0%, #c2b68f 100%);
+  border-radius: 2px;
+  margin-bottom: 1.8rem;
+  animation: underlineGrow 1.2s ease forwards;
+  opacity: 0;
+  animation-delay: 0.5s;
+}
+
+@keyframes underlineGrow {
+  from {
+    width: 0;
+    opacity: 0;
+  }
+  to {
+    width: 70px;
+    opacity: 1;
+  }
+}
+
+.service-text p {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* ستون تصاویر */
+.service-images {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+  max-width: 380px;
+  flex: 1;
+  position: relative;
+}
+
+/* ایجاد اختلاف عمودی برای لایه‌بندی عمق */
+.service-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+  position: relative;
+}
+
+/* افکت اختلاف عمودی */
+.service-image:nth-child(odd) {
+  top: 0;
+}
+
+.service-image:nth-child(even) {
+  top: 12px;
+}
+
+/* هاور تصاویر */
+.service-image:hover {
+  transform: scale(1.08) rotate(2deg);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2);
+  filter: brightness(1.1);
+  z-index: 10;
+  position: relative;
+}
+
+/* ریسپانسیو */
+@media (max-width: 900px) {
+  .service-section {
+    flex-direction: column;
+    padding: 3rem 1.5rem;
+    border-radius: 0;
+    box-shadow: none;
+    margin: 0;
+    animation: none;
+  }
+
+  .service-text,
+  .service-images {
+    max-width: 100%;
+    text-align: center !important;
+  }
+
+  .service-images {
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 1rem;
+  }
+
+  .service-image {
+    height: 140px;
+    min-width: 140px;
+    top: 0 !important;
+  }
+}
+
+
+
+/* حالت شب */
+.service-section.dark {
+  background: linear-gradient(270deg, #0f0f0f, #1a1a1a, #0f0f0f);
+  background-size: 600% 600%;
+  animation: bgGradient 20s ease infinite;
+  color: #f5f5f5;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+.service-section.dark .service-text {
+  background: rgba(30, 30, 30, 0.85);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.service-section.dark .service-text:hover {
+  background: rgba(35, 35, 35, 0.9);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+}
+
+.service-section.dark .service-text h3 {
+  color: #fff;
+}
+
+.service-section.dark .service-text p {
+  color: #ccc;
+}
+
+.service-section.dark .underline {
+  background: linear-gradient(90deg, #d4c59c 0%, #a8966a 100%);
+}
+
+.service-section.dark .service-image {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.service-section.dark .service-image:hover {
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7);
+  filter: brightness(1.2);
+}

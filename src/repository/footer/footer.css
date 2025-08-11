@@ -1,0 +1,118 @@
+.footer {
+  padding: 3rem 2rem 1rem;
+  font-family: 'Poppins', sans-serif;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+.footer.dark {
+  background: linear-gradient(180deg, #111 0%, #1a1a1a 100%);
+  color: #ccc;
+}
+
+.footer.light {
+  background: linear-gradient(180deg, #f0f0f0 0%, #fafafa 100%);
+  color: #333;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 2rem;
+}
+
+.footer.light .footer-top {
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-col h2.logo {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.footer-col h4 {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer.dark .footer-col ul li a {
+  color: #ccc;
+}
+
+.footer.dark .footer-col ul li a:hover {
+  color: #fff;
+}
+
+.footer.light .footer-col ul li a {
+  color: #333;
+}
+
+.footer.light .footer-col ul li a:hover {
+  color: #000;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 50%;
+  margin-right: 0.5rem;
+  font-size: 1.2rem;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.footer.dark .social-icons a {
+  color: #fff;
+}
+
+.footer.light .social-icons a {
+  background: rgba(0,0,0,0.05);
+  color: #000;
+}
+
+.social-icons a:hover {
+  background: #fff;
+  color: #111;
+  transform: translateY(-3px);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 1rem;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .social-icons {
+    justify-content: center;
+  }
+}

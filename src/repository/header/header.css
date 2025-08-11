@@ -1,0 +1,140 @@
+@font-face {
+  font-family: Poppins;
+  src: url("./../../../public/fonts/Poppins/PoppinsLatin-Black.otf")
+}
+
+/* پایه و رنگ‌ها برای حالت روشن */
+:root {
+  --bg-color: #F3F3F3;
+  --accent-color: #E9DCBE;
+  --text-light: #8E8B82;
+  --text-dark: #343434;
+}
+
+/* حالت شب */
+.app.dark {
+  --bg-color: #1e1e1e;
+  --accent-color: #D4C79C;
+  --text-light: #BFBFBF;
+  --text-dark: #1e1e1e;
+}
+
+/* استایل هدر */
+.header {
+  top: 0;
+  position: sticky;
+  display: flex;
+  font-family: 'Poppins';
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--text-dark);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+/* لوگو */
+.header-brand h1 {
+  color: var(--accent-color);
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+/* منوی دسکتاپ */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+  padding: 0.5rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover {
+  color: var(--text-light);
+  border-bottom: 2px solid var(--accent-color);
+}
+
+/* دکمه همبرگر (مخفی در دسکتاپ) */
+.hamburger-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--bg-color);
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* استایل موبایل */
+@media (max-width: 768px) {
+  .nav-links {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 70%;
+      height: 100vh;
+      background-color: var(--text-dark);
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      transition: right 0.3s ease-in-out;
+      box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+      z-index: 999;
+  }
+
+  .nav-links.active {
+      right: 0;
+  }
+
+  .hamburger-btn {
+      display: block;
+  }
+
+  .header-brand h1 {
+      font-size: 1.5rem;
+  }
+}
+
+/* دکمه تغییر زبان */
+.language-toggle {
+  background: none;
+  border: none;
+  color: inherit;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  margin-left: 1rem;
+}
+
+.language-toggle:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .nav-links.active .language-toggle {
+      margin: 1rem 0;
+      display: block;
+      width: 100%;
+      text-align: center;
+  }
+}
+
+/* دکمه حالت شب */
+.dark-mode-toggle {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-left: 10px;
+  color: inherit;
+}

@@ -1,0 +1,195 @@
+/* ادامه در main.css */
+.about-section {
+    padding: 6rem 2rem;
+    background-color: #f9f9f9;
+  }
+  
+  .about-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: auto;
+    gap: 3rem;
+  }
+  
+  .about-text {
+    flex: 1 1 400px;
+    text-align: right;
+    color: #343434;
+  }
+  
+  .about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .about-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+  
+  .about-image {
+    flex: 1 1 400px;
+  }
+  
+  .about-image img {
+    width: 100%;
+    border-radius: 12px;
+  
+  }
+  .about-section {
+    padding: 6rem 2rem;
+    background-color: var(--about-bg, #f9f9f9);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .about-section.dark {
+    --about-bg: #222222;
+    color: #e0d9b8;
+  }
+  
+  .about-text {
+    flex: 1 1 400px;
+    text-align: right;
+    color: var(--about-text-color, #343434);
+    transition: color 0.3s ease;
+  }
+  
+  .about-section.dark .about-text {
+    --about-text-color: #e0d9b8;
+  }
+  
+  .about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .about-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+  
+  /* برای تصویر در حالت تیره، اگر خواستی می‌تونی فیلتر بگذاری */
+  .about-section.dark .about-image img {
+    filter: brightness(0.8);
+  }
+  .about-section {
+    padding: 6rem 2rem;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    color: #343434;
+  }
+  
+  .about-section.dark {
+    background-color: #222222;
+    color: #e0d9b8;
+  }
+  
+  .about-text {
+    flex: 1 1 400px;
+    text-align: right;
+    transition: color 0.3s ease;
+  }
+  
+  .about-section.dark .about-text {
+    color: #e0d9b8;
+  }
+  
+  .about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .about-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+  
+  .about-image {
+    flex: 1 1 400px;
+  }
+  
+  .about-image img {
+    width: 100%;
+    border-radius: 12px;
+    transition: filter 0.3s ease;
+  }
+  
+  .about-section.dark .about-image img {
+    filter: brightness(0.8);
+  }
+  
+  .about-section {
+    padding: 6rem 2rem;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    color: #343434;
+  }
+  
+  .about-section.dark {
+    background-color: #222222;
+    color: #e0d9b8;
+  }
+  
+  .about-text {
+    flex: 1 1 400px;
+    text-align: right;
+    transition: color 0.3s ease;
+  }
+  
+  .about-section.dark .about-text {
+    color: #e0d9b8;
+  }
+  
+  .about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .about-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+  
+  .about-image {
+    flex: 1 1 400px;
+  }
+  
+  .about-image img {
+    width: 100%;
+    border-radius: 12px;
+    transition: filter 0.3s ease;
+  }
+  
+  .about-section.dark .about-image img {
+    filter: brightness(0.8);
+  }
+  
+
+  .cta-button {
+    background: transparent;
+    border: 2px solid var(--cta-border, #E9DCBE);
+    color: var(--cta-color, #343434);
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .app.dark .cta-button {
+    --cta-border: #d4c79c;
+    --cta-color: #e0d9b8;
+  }
+  
+  .cta-button:hover {
+    background: var(--cta-border, #e7e0d2);
+    color: #fff;
+  }
+  
+  .welcomepackage {
+    width: 130%;
+  }
+  
