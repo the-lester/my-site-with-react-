@@ -30,8 +30,8 @@ const Footer = ({ isEnglish, isDarkMode }) => {
           <div className="social-icons">
             <a href="#"><FaInstagram /></a>
             <a href="#"><FaTelegramPlane /></a>
-            <a href="#"><FaLinkedin /></a>
-            <a href="#"><FaGithub /></a>
+            <a href="https://linkedin.com/in/sepehr-borji-6b175134b"><FaLinkedin /></a>
+            <a href="https://github.com/the-lester"><FaGithub /></a>
           </div>
         </div>
       </div>

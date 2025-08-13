@@ -1,41 +1,50 @@
+
+@font-face {
+  font-family: farsi;
+  src: url(./../../../public/fonts/farsi/fonts/webfonts/Vazirmatn-Bold.woff2)
+}
+
+
 :root {
-  --bg-color: #F3F3F3; /* پس‌زمینه کلی سایت */
-  --hero-bg: #E9DCBE;  /* رنگ پس‌زمینه Hero */
-  --section-bg-light: #f9f9f9;
-  --section-bg-white: #ffffff;
-  --main-text: #343434;
-  --secondary-text: #5a5a5a;
-  --accent-color: #E9DCBE;
-  --service-border: #eee;
-  --typewriter-color: #343434;
-}
-
-/* حالت شب */
-.app.dark{
-  --bg-color: #1e1e1e;
-  --hero-bg: #2b2b2b;
-  --section-bg-light: #2b2b2b;
-  --section-bg-white: #1e1e1e;
-  --main-text: #f1f1f1;
-  --secondary-text: #cccccc;
-  --accent-color: #D4C79C;
-  --service-border: #444;
-  --typewriter-color: #f1f1f1;
+  /* 🎨 حالت روز - پالت خاکستری کرمی */
+  --bg-color: #F8F3CE;          /* پس‌زمینه کلی */
+  --hero-bg: #DDDAD0;           /* کرم روشن */
+  --section-bg-light: #F0EFEA;  /* کمی روشن‌تر از خاکستری */
+  --section-bg-white: #FFFFFF;  /* سفید خالص */
+  --main-text: #57564F;         /* خاکستری تیره */
+  --secondary-text: #7A7A73;    /* خاکستری متوسط */
+  --accent-color: #57564F;      /* تاکید خاکستری تیره */
+  --service-border: #DDDAD0;    /* خط دور کارت */
+  --typewriter-color: #57564F;  /* رنگ تایپ‌رایتر */
 }
 
 
+/* 🌙 حالت شب - پالت آبی خنک */
+.app.dark {
+  --bg-color: #0B1E2D;         /* آبی خیلی تیره */
+  --hero-bg: #1E3A5F;          /* آبی نفتی */
+  --section-bg-light: #1E3A5F;
+  --section-bg-white: #0B1E2D;
+  --main-text: #E2E8F0;        /* آبی خیلی روشن */
+  --secondary-text: #A8C0D6;   /* آبی خاکستری روشن */
+  --accent-color: #3A5F7A;     /* آبی خاکستری */
+  --service-border: #2A3A5F;
+  --typewriter-color: #A8C0D6;
+}
+
+/* پایه متن و بک‌گراند */
 .main {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins', sans-serif , "farsi";
   color: var(--main-text);
   line-height: 1.6;
-  background: #000;
+  background-color: var(--bg-color);
 }
 
 /* Hero Section */
 .hero {
   padding: 6rem 2rem;
   text-align: center;
-  background-color: var(--accent-color);
+  background-color: var(--hero-bg);
   position: relative;
   overflow: hidden;
   height: 200px;
@@ -48,7 +57,7 @@
   left: 0;
   right: 0;
   height: 100%;
-  background: linear-gradient(135deg, rgba(233,220,190,0.9) 0%, rgba(233,220,190,0.7) 100%);
+  background: linear-gradient(135deg, rgba(0,0,0,0.05) 0%, rgba(0,0,0,0.05) 100%);
   z-index: 0;
 }
 
@@ -175,16 +184,14 @@
   margin-left: auto;
 }
 
-/* Responsive Adjustments */
+/* Responsive */
 @media (max-width: 768px) {
   .hero {
     padding: 4rem 1.5rem;
   }
-  
   .section {
     padding: 3rem 1.5rem;
   }
-  
   .service-grid {
     grid-template-columns: 1fr;
   }
@@ -194,38 +201,10 @@
   .hero {
     padding: 3rem 1rem;
   }
-  
   .section {
     padding: 2rem 1rem;
   }
-  
   .service-card {
     padding: 1.5rem;
   }
-}
-
-
-
-
-
-
-
-.main {
-  background-color: var(--bg-color);
-}
-
-.hero {
-  background-color: var(--hero-bg);
-}
-
-.about {
-  background-color: var(--section-bg-light);
-}
-
-.services {
-  background-color: var(--section-bg-white);
-}
-
-.service-card {
-  background-color: var(--section-bg-white);
 }

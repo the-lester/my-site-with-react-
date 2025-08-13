@@ -46,7 +46,7 @@ console.log(isDarkMode);
 
 
   return (
-    <section className={`about-section ${isDarkMode ? "dark" : "light"}`}>
+    <section id="about" className={`about-section ${isDarkMode ? "dark" : "light"}`}>
       <div className="about-content">
         <div className="about-text" ref={textRef}>
           <h2>{title}</h2>

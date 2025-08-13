@@ -1,10 +1,13 @@
 import React from "react";
 import "./main.css";
-
 import Hero from "./HERO/hero";
 import Services from "./services/Services";
-
 import About from "./about-us/about-us";
+
+
+
+
+
 
 const Main = ({ isEnglish, isDarkMode }) => {
   const content = {

@@ -1,5 +1,18 @@
+
+
+@font-face {
+  font-family: farsi;
+  src: url(./../../../../public/fonts/farsi/fonts/webfonts/Vazirmatn-Bold.woff2)
+}
+
+
+
+
 .hero-section {
   position: relative;
+
+  font-family: 'Poppins',"farsi";
+
   height: 100vh;
   background: var(--hero-bg, #ffffff);
   display: flex;
@@ -9,6 +22,7 @@
   text-align: center;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
+
 
 .app.dark .hero-section {
   --hero-bg: #1e1e1e;
@@ -51,6 +65,8 @@ h1 {
 }
 
 .cta-button {
+  font-family: 'Poppins',"farsi";
+
   background: transparent;
   border: 2px solid var(--cta-border, #E9DCBE);
   color: var(--cta-color, #343434);
@@ -73,4 +89,37 @@ h1 {
 
 .welcomepackage {
   width: 130%;
+}
+:root {
+  /* پالت حالت روز */
+  --hero-bg: #F8F3CE;           /* پس‌زمینه کرمی خیلی روشن */
+  --hero-text-color: #57564F;   /* خاکستری تیره برای متن اصلی */
+  --hero-subtitle-color: #7A7A73; /* خاکستری متوسط برای زیرعنوان */
+  --cta-border: #57564F;        /* خاکستری تیره برای حاشیه دکمه */
+  --cta-color: #57564F;         /* رنگ متن دکمه */
+  --cta-hover-bg: #7A7A73;      /* رنگ بک‌گراند هنگام هاور دکمه */
+  --cta-hover-color: #F8F3CE;   /* رنگ متن هنگام هاور دکمه */
+}
+
+/* استفاده در سلکتورها */
+.hero-section {
+  background: var(--hero-bg);
+  color: var(--hero-text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.subtitle {
+  color: var(--hero-subtitle-color);
+  transition: color 0.3s ease;
+}
+
+.cta-button {
+  border: 2px solid var(--cta-border);
+  color: var(--cta-color);
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  background: var(--cta-hover-bg);
+  color: var(--cta-hover-color);
 }

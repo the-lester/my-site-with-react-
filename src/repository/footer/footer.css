@@ -1,17 +1,46 @@
+@font-face {
+  font-family: farsi;
+  src: url(./../../../public/fonts/farsi/fonts/webfonts/Vazirmatn-Bold.woff2);
+}
+
+
+
+:root {
+  /* حالت روز - پالت جدید */
+  --footer-bg-light: linear-gradient(180deg, #F8F3CE 0%, #DDDAD0 100%);
+  --footer-text-light: #57564F;
+  --footer-link-light: #7A7A73;
+  --footer-link-hover-light: #57564F;
+  --social-bg-light: rgba(87, 86, 79, 0.05);
+  --social-color-light: #57564F;
+
+  /* حالت شب (همون قبلی) */
+  --footer-bg-dark: linear-gradient(180deg, #0B1E2D 0%, #1E3A5F 100%);
+  --footer-text-dark: #E2E8F0;
+  --footer-link-dark: #A8C0D6;
+  --footer-link-hover-dark: #fff;
+  --social-bg-dark: rgba(255,255,255,0.05);
+  --social-color-dark: #E2E8F0;
+
+  /* مشترک */
+  --social-hover-bg: #fff;
+  --social-hover-color: #111;
+}
+
 .footer {
   padding: 3rem 2rem 1rem;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins',  "farsi" ;
   transition: background 0.4s ease, color 0.4s ease;
 }
 
-.footer.dark {
-  background: linear-gradient(180deg, #111 0%, #1a1a1a 100%);
-  color: #ccc;
+.footer.light {
+  background: var(--footer-bg-light);
+  color: var(--footer-text-light);
 }
 
-.footer.light {
-  background: linear-gradient(180deg, #f0f0f0 0%, #fafafa 100%);
-  color: #333;
+.footer.dark {
+  background: var(--footer-bg-dark);
+  color: var(--footer-text-dark);
 }
 
 .footer-top {
@@ -19,12 +48,16 @@
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 2rem;
-  border-bottom: 1px solid rgba(255,255,255,0.1);
+  border-bottom: 1px solid rgba(0,0,0,0.1);
   padding-bottom: 2rem;
 }
 
 .footer.light .footer-top {
-  border-bottom: 1px solid rgba(0,0,0,0.1);
+  border-bottom-color: rgba(0,0,0,0.1);
+}
+
+.footer.dark .footer-top {
+  border-bottom-color: rgba(255,255,255,0.1);
 }
 
 .footer-col {
@@ -56,20 +89,20 @@
   transition: color 0.3s ease;
 }
 
-.footer.dark .footer-col ul li a {
-  color: #ccc;
-}
-
-.footer.dark .footer-col ul li a:hover {
-  color: #fff;
-}
-
 .footer.light .footer-col ul li a {
-  color: #333;
+  color: var(--footer-link-light);
 }
 
 .footer.light .footer-col ul li a:hover {
-  color: #000;
+  color: var(--footer-link-hover-light);
+}
+
+.footer.dark .footer-col ul li a {
+  color: var(--footer-link-dark);
+}
+
+.footer.dark .footer-col ul li a:hover {
+  color: var(--footer-link-hover-dark);
 }
 
 .social-icons a {
@@ -78,25 +111,22 @@
   justify-content: center;
   width: 38px;
   height: 38px;
-  background: rgba(255,255,255,0.05);
+  background: var(--social-bg-light);
   border-radius: 50%;
   margin-right: 0.5rem;
   font-size: 1.2rem;
-  transition: background 0.3s ease, transform 0.3s ease;
+  transition: background 0.3s ease, transform 0.3s ease, color 0.3s ease;
+  color: var(--social-color-light);
 }
 
 .footer.dark .social-icons a {
-  color: #fff;
-}
-
-.footer.light .social-icons a {
-  background: rgba(0,0,0,0.05);
-  color: #000;
+  background: var(--social-bg-dark);
+  color: var(--social-color-dark);
 }
 
 .social-icons a:hover {
-  background: #fff;
-  color: #111;
+  background: var(--social-hover-bg);
+  color: var(--social-hover-color);
   transform: translateY(-3px);
 }
 

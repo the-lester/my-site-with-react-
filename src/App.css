@@ -1,67 +1,62 @@
-.App {
-  text-align: center;
-}
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-*{
-  
-align-items: center;
-justify-content: center;
-  /*background: rgb(36, 52, 105);*/
-  }
-/* global.css — شامل متغیرها و تغییر تم */
-:root{
-  --bg: #ffffff;
-  --panel: rgba(255,255,255,0.85);
-  --text: #343434;
-  --muted: #666;
-  --accent: #E9DCBE;
-  --shadow: 0 10px 30px rgba(0,0,0,0.06);
+
+/* ------------------------------
+   🌞 حالت روز (پالت سبز خاکی)
+------------------------------ */
+:root {
+  --bg: #F8F3CE;           /* پس‌زمینه خیلی روشن کرمی */
+  --panel: rgba(221, 218, 208, 0.85); /* خاکستری روشن شفاف */
+  --text: #57564F;         /* خاکستری تیره */
+  --muted: #7A7A73;        /* خاکستری متوسط */
+  --accent: #DDDAD0;       /* خاکستری روشن */
+  --highlight: #57564F;    /* رنگ تاکید خاکستری تیره */
+  --shadow: 0 10px 30px rgba(87, 86, 79, 0.1);
   --glass-blur: 8px;
-  --header-bg: #222;
-  --footer-bg: linear-gradient(180deg, #111 0%, #1a1a1a 100%);
+  --header-bg: #57564F;    /* هدر خاکستری تیره */
+  --footer-bg: linear-gradient(180deg, #7A7A73 0%, #57564F 100%);
 }
 
-/* dark theme */
+
+/* ------------------------------
+   🌙 حالت شب (پالت آبی)
+------------------------------ */
 :root.dark {
-  --bg: #0f1115;
-  --panel: rgba(20,20,25,0.6);
-  --text: #e8e8e8;
-  --muted: #bdbdbd;
-  --accent: #C8B28C; /* طلایی ملایم */
+  --bg: #0B1E2D;             /* آبی خیلی تیره */
+  --panel: rgba(15, 30, 45, 0.6);
+  --text: #E2E8F0;           /* آبی خیلی روشن برای متن */
+  --muted: #A8C0D6;          /* آبی روشن خاکستری */
+  --accent: #3A5F7A;         /* آبی خاکستری */
+  --highlight: #1E3A5F;      /* آبی نفتی */
   --shadow: 0 10px 30px rgba(0,0,0,0.6);
   --glass-blur: 6px;
-  --header-bg: #0b0b0b;
-  --footer-bg: linear-gradient(180deg, #000 0%, #0b0b0b 100%);
+  --header-bg: #0B1E2D;
+  --footer-bg: linear-gradient(180deg, #1E3A5F 0%, #0B1E2D 100%);
 }
 
-
-
-/* پایه */
+/* ------------------------------
+   📦 پایه
+------------------------------ */
 * { box-sizing: border-box; }
-html,body,#root { height:100%; }
+html, body, #root { height: 100%; }
 body {
   margin: 0;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins', sans-serif , "farsi";
   background: var(--bg);
   color: var(--text);
-  -webkit-font-smoothing:antialiased;
-  -moz-osx-font-smoothing:grayscale;
   transition: background 300ms ease, color 300ms ease;
 }
 
-/* یکسری کلاس‌های پایه‌ای که قبلاً داشتی (نمونه) */
+/* ------------------------------
+   🏠 ساختار اصلی
+------------------------------ */
 .app {
   min-height: 100vh;
   background: var(--bg);
   transition: background 300ms ease, color 300ms ease;
+
 }
 
-/* header (پایه‌ای) */
+/* هدر */
 .header {
   top: 0;
   position: sticky;
@@ -70,14 +65,15 @@ body {
   align-items: center;
   padding: 1rem 2rem;
   background-color: var(--header-bg);
-  color: var(--accent);
+  color: var(--highlight);
   z-index: 50;
 }
 
 /* لینک‌ها */
-.nav-links a { color: var(--accent); text-decoration:none; }
+.nav-links a { color: var(--highlight); text-decoration: none; }
+.nav-links a:hover { color: var(--accent); }
 
-/* کارت‌ها، پنل‌ها */
+/* پنل‌ها */
 .panel {
   background: var(--panel);
   backdrop-filter: blur(var(--glass-blur));
@@ -85,40 +81,34 @@ body {
   box-shadow: var(--shadow);
 }
 
-/* footer */
+/* فوتر */
 .footer {
   background: var(--footer-bg);
   color: var(--muted);
+  padding: 1rem;
+  text-align: center;
 }
 
-/* راست‌چین / چپ‌چین برای تیترها */
+/* دکمه‌ها */
+button {
+  background-color: var(--highlight);
+  color: var(--text);
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 180ms ease;
+}
+button:hover {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+/* راست‌چین / چپ‌چین */
 [dir="rtl"] .service-text { text-align: right; }
 [dir="ltr"] .service-text { text-align: left; }
 
-/* بعضی transition های مرسوم */
-button { transition: all 180ms ease; }
-
-/* media */
+/* ریسپانسیو */
 @media (max-width: 768px) {
   .header { padding: 0.8rem 1rem; }
-}
-
-.main {
-  background-color: var(--bg-color);
-}
-
-.hero {
-  background-color: var(--hero-bg);
-}
-
-.about {
-  background-color: var(--section-bg-light);
-}
-
-.services {
-  background-color: var(--section-bg-white);
-}
-
-.service-card {
-  background-color: var(--section-bg-white);
 }
